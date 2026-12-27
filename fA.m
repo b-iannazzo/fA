@@ -86,7 +86,8 @@ switch alg
         end
         
     case {'matlab', 0}
-        F = funm(A, f);
+        % requires a primary matrix function
+        F = f(A);
 
     case {'vpa', 10}
         A = vpa(A, digits); 
